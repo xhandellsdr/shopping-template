@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopping Hub</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f7f7f7;
+        }
+        header {
+            background: #222;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background: #fff;
+            padding: 15px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            border-bottom: 1px solid #ddd;
+        }
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+        }
+        .hero {
+            background: url('https://via.placeholder.com/1400x400?text=Shopping+Banner') no-repeat center/cover;
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 40px;
+            font-weight: bold;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+        }
+        .section {
+            padding: 40px;
+            max-width: 1100px;
+            margin: auto;
+        }
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+        .product-card {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .product-card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+        footer {
+            background: #222;
+            padding: 20px;
+            color: white;
+            text-align: center;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Shopping Hub</h1>
+    <p>Your go-to spot for the best deals and trendy finds</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#products">Products</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">SHOP THE LATEST TRENDS</div>
+
+<section class="section" id="products">
+    <h2>Featured Products</h2>
+    <div class="products">
+        <div class="product-card">
+            <img src="https://via.placeholder.com/250?text=Item+1" alt="Item 1">
+            <h3>Trendy Bag</h3>
+            <p>₱499.00</p>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/250?text=Item+2" alt="Item 2">
+            <h3>Stylish Shoes</h3>
+            <p>₱799.00</p>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/250?text=Item+3" alt="Item 3">
+            <h3>Fashion Shirt</h3>
+            <p>₱299.00</p>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/250?text=Item+4" alt="Item 4">
+            <h3>Beauty Set</h3>
+            <p>₱599.00</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="about">
+    <h2>About Us</h2>
+    <p>Welcome to Shopping Hub — your online source of curated fashion, beauty, and lifestyle essentials. We aim to provide affordable yet stylish products for everyone.</p>
+</section>
+
+<section class="section" id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: support@shoppinghub.com</p>
+    <p>Facebook: fb.com/shoppinghub</p>
+</section>
+
+<footer>
+    <p>© 2025 Shopping Hub. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
